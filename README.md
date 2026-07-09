@@ -1,3 +1,16 @@
-# testsite
+# Electropower Engineering Website
 
-Initial public repository for testsite.
+Modern Next.js website for Electropower Engineering.
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
